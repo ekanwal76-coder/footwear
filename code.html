@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-primary-fixed-variant": "#474747", "outline": "#7e7576", "surface-container-highest": "#e3e2e2", "hairline-gray": "#E0E0E0", "tertiary-fixed-dim": "#c6c6c6", "error": "#ba1a1a", "error-container": "#ffdad6", "on-primary-fixed": "#1b1b1b", "primary": "#000000", "tertiary": "#000000", "inverse-surface": "#303031", "surface": "#fbf9f9", "on-secondary-container": "#636262", "surface-container-high": "#e9e8e7", "on-primary": "#ffffff", "surface-dim": "#dbdad9", "on-error": "#ffffff", "secondary-fixed": "#e5e2e1", "tertiary-container": "#1a1c1c", "surface-variant": "#e3e2e2", "on-secondary-fixed": "#1c1b1b", "secondary-fixed-dim": "#c8c6c5", "on-tertiary-fixed-variant": "#454747", "primary-container": "#1b1b1b", "on-tertiary-fixed": "#1a1c1c", "secondary-container": "#e2dfde", "on-tertiary-container": "#838484", "on-surface": "#1b1c1c", "on-error-container": "#93000a", "on-secondary": "#ffffff", "tertiary-fixed": "#e2e2e2", "optic-white": "#FFFFFF", "surface-container-low": "#f5f3f3", "primary-fixed-dim": "#c6c6c6", "primary-fixed": "#e2e2e2", "on-surface-variant": "#4c4546", "surface-container": "#efeded", "platinum-muted": "#F4F4F4", "on-primary-container": "#848484", "surface-tint": "#5e5e5e", "background": "#fbf9f9", "secondary": "#5f5e5e", "inverse-on-surface": "#f2f0f0", "on-background": "#1b1c1c", "surface-container-lowest": "#ffffff", "surface-bright": "#fbf9f9", "inverse-primary": "#c6c6c6", "outline-variant": "#cfc4c5", "charcoal-border": "#262626", "on-tertiary": "#ffffff", "on-secondary-fixed-variant": "#474746" }, "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, "spacing": { "margin": "1.25rem", "space-xs": "0.25rem", "gutter-desktop": "2.5rem", "space-sm": "0.5rem", "margin-desktop": "4rem", "space-md": "1rem", "space-lg": "2rem", "gutter": "1.5rem", "space-xl": "4rem" }, "fontFamily": { "body-sm": [ "Montserrat" ], "display-hero": [ "Montserrat" ], "body-lg": [ "Montserrat" ], "headline-md": [ "Montserrat" ], "headline-lg-mobile": [ "Montserrat" ], "body-md": [ "Montserrat" ], "headline-lg": [ "Montserrat" ], "headline-sm": [ "Montserrat" ], "label-caps": [ "Montserrat" ], "label-sm": [ "Montserrat" ], "display-hero-mobile": [ "Montserrat" ] }, "fontSize": { "body-sm": [ "11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "400" } ], "display-hero": [ "48px", { "lineHeight": "56px", "letterSpacing": "0.15em", "fontWeight": "600" } ], "body-lg": [ "15px", { "lineHeight": "24px", "letterSpacing": "0.02em", "fontWeight": "400" } ], "headline-md": [ "20px", { "lineHeight": "28px", "letterSpacing": "0.08em", "fontWeight": "500" } ], "headline-lg-mobile": [ "22px", { "lineHeight": "30px", "letterSpacing": "0.08em", "fontWeight": "500" } ], "body-md": [ "13px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "400" } ], "headline-lg": [ "32px", { "lineHeight": "40px", "letterSpacing": "0.1em", "fontWeight": "500" } ], "headline-sm": [ "16px", { "lineHeight": "24px", "letterSpacing": "0.06em", "fontWeight": "500" } ], "label-caps": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.18em", "fontWeight": "600" } ], "label-sm": [ "10px", { "lineHeight": "14px", "letterSpacing": "0.14em", "fontWeight": "500" } ], "display-hero-mobile": [ "28px", { "lineHeight": "36px", "letterSpacing": "0.12em", "fontWeight": "600" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-optic-white/95 backdrop-blur-md"><div class="h-24 w-full px-margin md:px-margin-desktop flex flex-col justify-between py-space-sm"><div class="flex items-center justify-between w-full"><div class="flex items-center gap-space-lg"><img alt="Saint Laurent Paris Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDNYGJ6gDY46iUj63_p_MIgKTqDY4B-5bobxL1kYYi6sHNmeE8Pr4JnTogiPRxJDvGCUL5eoZynKQ56ZTRj9XjasQOuUfwBZMSFenDPlW39VXJlEv3wNhXGiZkof73MIyFZmX07_bZhSKZtR9u9B26g0Jz59EY811IGWHJ1KbUxy99nj5Az7HNq3yZtwyl6lp7VrGyZj2lPEDr_rPWMFPeDIr9AcQrroeqetrZd1b1Heg"/><span class="font-label-caps text-label-caps text-on-surface hidden lg:inline tracking-widest uppercase">SAINT LAURENT</span><div class="hidden md:flex items-center gap-space-md font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant"><span class="cursor-pointer hover:text-on-surface transition-colors">UNITED STATES / EN</span><span class="text-hairline-gray">|</span><span class="cursor-pointer hover:text-on-surface transition-colors">CLIENT SERVICE</span></div></div><div class="flex items-center gap-space-lg font-label-caps text-label-caps uppercase"><a class="flex items-center gap-space-xs text-on-surface hover:text-secondary transition-colors" data-path="search" href="#"><span class="material-symbols-outlined text-[18px]">search</span><span class="hidden sm:inline">SEARCH</span></a><a class="flex items-center gap-space-xs text-on-surface hover:text-secondary transition-colors" data-path="wishlist" href="#"><span class="material-symbols-outlined text-[18px]">favorite</span><span class="hidden sm:inline">WISHLIST</span></a><a class="flex items-center gap-space-xs text-on-surface hover:text-secondary transition-colors" data-path="shopping-bag" href="#"><span class="material-symbols-outlined text-[18px]">shopping_bag</span><span>BAG (0)</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div><nav class="flex items-center justify-center gap-space-md lg:gap-gutter-desktop overflow-x-auto py-space-xs" data-active-classes="text-primary font-semibold underline underline-offset-8 decoration-1 decoration-primary"><a aria-current="page" class="tracking-widest uppercase transition-colors whitespace-nowrap text-primary font-semibold underline underline-offset-8 decoration-1 decoration-primary" data-path="pumps-and-stiletto" href="#">PUMPS &amp; STILETTO</a><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface tracking-widest uppercase transition-colors whitespace-nowrap" data-path="sandals" href="#">SANDALS</a><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface tracking-widest uppercase transition-colors whitespace-nowrap" data-path="mules-and-slides" href="#">MULES &amp; SLIDES</a><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface tracking-widest uppercase transition-colors whitespace-nowrap" data-path="boots" href="#">BOOTS</a><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface tracking-widest uppercase transition-colors whitespace-nowrap" data-path="opyum-collection" href="#">OPYUM COLLECTION</a><a class="font-label-caps text-label-caps text-on-surface-variant hover:text-on-surface tracking-widest uppercase transition-colors whitespace-nowrap" data-path="editorial" href="#">EDITORIAL</a></nav></div></header><main class="w-full pt-24 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<!-- Top Subtle Announcement Bar (Haute Couture Precision) -->
+<div class="w-full bg-primary text-on-primary py-2 px-margin md:px-margin-desktop flex items-center justify-between text-center transition-all">
+<div class="hidden lg:flex items-center gap-space-md font-label-sm text-label-sm tracking-widest text-on-primary/70">
+<span>SPRING / SUMMER 2025 COUTURE SHOWCASE</span>
+<span class="text-on-primary/30">/</span>
+<span>PARIS — 37 RUE DE BELLECHASSE</span>
+</div>
+<div class="mx-auto lg:mx-0 font-label-caps text-label-caps tracking-widest flex items-center gap-space-sm">
+<span class="w-1.5 h-1.5 bg-optic-white inline-block"></span>
+      COMPLIMENTARY CONCIERGE DELIVERY &amp; SIGNATURE GIFT BOXING ON ALL FOOTWEAR ORDERS
+    </div>
+<div class="hidden lg:flex items-center gap-space-md font-label-sm text-label-sm tracking-widest">
+<a class="hover:text-optic-white/70 transition-colors uppercase" href="#services">SALON PRIVÉ APPOINTMENT</a>
+</div>
+</div>
+<!-- Campaign Editorial Header Banner (Stark Parisian Layout) -->
+<section class="w-full bg-surface-container-lowest px-margin md:px-margin-desktop py-space-xl border-b border-hairline-gray">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-end">
+<div class="lg:col-span-8 flex flex-col gap-space-sm">
+<span class="font-label-caps text-label-caps tracking-[0.25em] text-secondary uppercase">WINTER 24 / SPRING 25 COLLECTION — ESCARPINS</span>
+<h1 class="font-display-hero text-display-hero uppercase tracking-tighter text-on-surface leading-none">
+          ARCHITECTURAL<br/>ELEVATION
+        </h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl mt-space-xs font-normal tracking-wide">
+          Sculptural heels, archival monograms, and gloss lacquered leathers. Form distilled to provocative geometry and unyielding tension.
+        </p>
+</div>
+<div class="lg:col-span-4 flex flex-col justify-end lg:items-end gap-space-xs text-left lg:text-right">
+<span class="font-label-caps text-label-caps uppercase tracking-widest text-on-surface">EDITION: MONOGRAM &amp; STILETTO</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant uppercase tracking-wider">CRAFTED IN SCANDICCI, FLORENCE • 28 EDITIONS</span>
+<div class="flex items-center gap-space-sm mt-space-sm">
+<a class="font-label-caps text-label-caps text-on-surface uppercase border-b border-primary pb-0.5 hover:text-secondary hover:border-secondary transition-all" href="#catalogue">EXPLORE ARCHIVE</a>
+<span class="text-hairline-gray">/</span>
+<button class="font-label-caps text-label-caps text-secondary uppercase hover:text-on-surface transition-colors" id="view-lookbook-btn">EDITORIAL FILM</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Filter & Sub-Navigation Bar (Stick-aligned Minimalist Ribbon) -->
+<div class="w-full sticky top-24 z-40 bg-optic-white/95 backdrop-blur-md border-b border-hairline-gray">
+<div class="px-margin md:px-margin-desktop py-3 flex flex-wrap items-center justify-between gap-y-3">
+<!-- Silhouette category pills -->
+<div class="flex items-center gap-space-md overflow-x-auto no-scrollbar py-1">
+<button class="filter-tab active font-label-caps text-label-caps tracking-widest uppercase text-on-surface font-semibold border-b border-primary pb-0.5 whitespace-nowrap">
+          ALL HEELS (28)
+        </button>
+<button class="filter-tab font-label-caps text-label-caps tracking-widest uppercase text-on-surface-variant hover:text-on-surface whitespace-nowrap transition-colors">
+          OPYUM MONOGRAM
+        </button>
+<button class="filter-tab font-label-caps text-label-caps tracking-widest uppercase text-on-surface-variant hover:text-on-surface whitespace-nowrap transition-colors">
+          STILETTO PUMPS
+        </button>
+<button class="filter-tab font-label-caps text-label-caps tracking-widest uppercase text-on-surface-variant hover:text-on-surface whitespace-nowrap transition-colors">
+          STRAPPY SANDALS
+        </button>
+<button class="filter-tab font-label-caps text-label-caps tracking-widest uppercase text-on-surface-variant hover:text-on-surface whitespace-nowrap transition-colors">
+          SLINGBACKS
+        </button>
+<button class="filter-tab font-label-caps text-label-caps tracking-widest uppercase text-on-surface-variant hover:text-on-surface whitespace-nowrap transition-colors">
+          PLATFORMS
+        </button>
+</div>
+<!-- Parametric Filter Triggers -->
+<div class="flex items-center gap-space-md ml-auto font-label-caps text-label-caps tracking-widest uppercase">
+<div class="relative group">
+<button class="flex items-center gap-space-xs text-on-surface hover:text-secondary transition-colors py-1">
+<span>HEEL HEIGHT</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+<!-- Minimalist Dropdown Frame -->
+<div class="absolute right-0 top-full mt-2 w-48 bg-optic-white border border-charcoal-border p-4 hidden group-hover:flex flex-col gap-2 z-50">
+<label class="flex items-center gap-2 cursor-pointer font-body-sm text-body-sm normal-case tracking-normal">
+<input class="accent-primary rounded-none" type="checkbox"/> 85 MM / 3.3 IN (LOW)
+            </label>
+<label class="flex items-center gap-2 cursor-pointer font-body-sm text-body-sm normal-case tracking-normal">
+<input checked="" class="accent-primary rounded-none" type="checkbox"/> 105 MM / 4.1 IN (SIGNATURE)
+            </label>
+<label class="flex items-center gap-2 cursor-pointer font-body-sm text-body-sm normal-case tracking-normal">
+<input checked="" class="accent-primary rounded-none" type="checkbox"/> 110 MM / 4.3 IN (EXTREME)
+            </label>
+<label class="flex items-center gap-2 cursor-pointer font-body-sm text-body-sm normal-case tracking-normal">
+<input class="accent-primary rounded-none" type="checkbox"/> 120 MM+ PLATFORM
+            </label>
+</div>
+</div>
+<div class="relative group hidden sm:block">
+<button class="flex items-center gap-space-xs text-on-surface hover:text-secondary transition-colors py-1">
+<span>FINISH</span>
+<span class="material-symbols-outlined text-[16px]">expand_more</span>
+</button>
+<div class="absolute right-0 top-full mt-2 w-44 bg-optic-white border border-charcoal-border p-4 hidden group-hover:flex flex-col gap-2 z-50">
+<span class="text-label-sm font-label-sm text-on-surface-variant">MATERIAL SELECT</span>
+<button class="text-left font-body-sm text-body-sm hover:font-medium">PATENT LACQUER</button>
+<button class="text-left font-body-sm text-body-sm hover:font-medium">CALFSKIN NAPPA</button>
+<button class="text-left font-body-sm text-body-sm hover:font-medium">CROCO-EMBOSSED</button>
+<button class="text-left font-body-sm text-body-sm hover:font-medium">LIQUID METALLIC</button>
+</div>
+</div>
+<div class="border-l border-hairline-gray pl-space-md flex items-center gap-2">
+<span class="text-secondary hidden md:inline">SORT:</span>
+<button class="font-label-caps text-label-caps text-on-surface font-semibold hover:text-secondary flex items-center gap-1">
+            FEATURED <span class="material-symbols-outlined text-[16px]">sort</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Primary Showcase Grid: Asymmetrical Editorial Composition -->
+<section class="w-full bg-surface-container-lowest" id="catalogue">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border-b border-hairline-gray">
+<!-- PRODUCT 1: The Iconic OPYUM 110 (Spans full feature presence) -->
+<article class="group relative flex flex-col justify-between border-b md:border-b-0 md:border-r border-hairline-gray bg-optic-white p-space-md lg:p-space-lg transition-all duration-300">
+<!-- Status & Wishlist Action -->
+<div class="flex items-start justify-between w-full z-10">
+<span class="font-label-sm text-label-sm bg-primary text-on-primary px-2 py-0.5 uppercase tracking-widest font-medium">ICONIC SILHOUETTE</span>
+<button aria-label="Save to Wishlist" class="wishlist-btn text-on-surface hover:text-error transition-colors p-1" data-item="opyum-110">
+<span class="material-symbols-outlined text-[20px]">favorite_border</span>
+</button>
+</div>
+<!-- Product Image Stage -->
+<div class="relative w-full aspect-[4/5] my-space-md flex items-center justify-center overflow-hidden bg-platinum-muted/40">
+<img class="object-contain w-full h-full p-4 transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Editorial studio photograph of Saint Laurent OPYUM 110 pump in black mirror patent leather with sculptural matte black YSL monogram heel. Set on pristine white museum cyclorama with sharp high-contrast Parisian fashion lighting, razor-sharp stiletto profile and polished sole." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmtJtOnrQya0yGVL26ytp_uSnY_2W8ID4QyZ6KdB1BMm6lqXxh-mONxVrJEXBpiKP4dkCHjbDG6UZsVuaqz_4KhwYeIY0q3hxPb8DsdnWWO5kQjS4WAvSv52-Bzu_H5lF3O9ZYOySViIrWjbA--VsYqm3DV__cWCKp9mjfliwoT7ZgIdSUaIB1FUuN9QFchMDo3-BeCUL221tfNrwyU1hb-Cx3KdktzzbQc3wuSpDg"/>
+<div class="absolute bottom-2 left-2 right-2 bg-optic-white/95 backdrop-blur border border-hairline-gray py-2 px-3 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-between">
+<span class="font-label-sm text-label-sm tracking-widest text-on-surface">QUICK ACQUIRE</span>
+<span class="font-label-sm text-label-sm text-secondary">36 • 37 • 38 • 39 • 40</span>
+</div>
+</div>
+<!-- Metadata & Specifications -->
+<div class="flex flex-col gap-1 w-full pt-space-xs">
+<div class="flex items-baseline justify-between">
+<h2 class="font-label-caps text-label-caps tracking-widest uppercase text-on-surface font-semibold">OPYUM 110 PUMPS</h2>
+<span class="font-body-md text-body-md text-on-surface font-medium">$1,490</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary tracking-normal">Patent leather with sculpted interlocking monogram heel</p>
+<div class="flex items-center justify-between mt-2 pt-2 border-t border-hairline-gray/60 font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>HEEL: 110 MM / 4.3 IN</span>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 bg-primary border border-hairline-gray inline-block" title="Noir Patent"></span>
+<span class="w-2.5 h-2.5 bg-error border border-hairline-gray inline-block" title="Rouge Opium"></span>
+<span class="w-2.5 h-2.5 bg-[#d4af37] border border-hairline-gray inline-block" title="Gold Heel"></span>
+</div>
+</div>
+</div>
+</article>
+<!-- PRODUCT 2: ANJA 105 PUMP -->
+<article class="group relative flex flex-col justify-between border-b md:border-b-0 lg:border-r border-hairline-gray bg-optic-white p-space-md lg:p-space-lg transition-all duration-300">
+<div class="flex items-start justify-between w-full z-10">
+<span class="font-label-sm text-label-sm border border-primary text-on-surface px-2 py-0.5 uppercase tracking-widest font-medium">NEW SEASON</span>
+<button aria-label="Save to Wishlist" class="wishlist-btn text-on-surface hover:text-error transition-colors p-1" data-item="anja-105">
+<span class="material-symbols-outlined text-[20px]">favorite_border</span>
+</button>
+</div>
+<div class="relative w-full aspect-[4/5] my-space-md flex items-center justify-center overflow-hidden bg-platinum-muted/40">
+<img class="object-contain w-full h-full p-4 transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Stark high-fashion product photography of Saint Laurent ANJA 105 pump in smooth black box calfskin leather. Elongated sharp pointed toe with low-cut plunge vamp and ultra-slender architectural lacquered stiletto heel, staged on stark architectural concrete podium." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdqjA-uABKmJIKmDG_gX2WGIRhVG0j_5cz-kANqmBozntHnZRIvq_JrDAbM-zKypXoPCyyYZcSk5XXu5G43ErYMFETH9ASymOaqRSUi2GzjG3wFD2-nNjoIBH3Z1g187LYfVgBQkrQXwGogVg-DphwC7Ri-V1-Y9pJLxTMSM9lwO4oOnI3JDSvDEwgQ28wmCcd8DmQ4O3awIlYJO7WPDk5yb8bQviSEX7XpcC-oacV"/>
+<div class="absolute bottom-2 left-2 right-2 bg-optic-white/95 backdrop-blur border border-hairline-gray py-2 px-3 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-between">
+<span class="font-label-sm text-label-sm tracking-widest text-on-surface">QUICK ACQUIRE</span>
+<span class="font-label-sm text-label-sm text-secondary">35.5 • 37 • 38 • 38.5 • 41</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 w-full pt-space-xs">
+<div class="flex items-baseline justify-between">
+<h2 class="font-label-caps text-label-caps tracking-widest uppercase text-on-surface font-semibold">ANJA 105 PUMP</h2>
+<span class="font-body-md text-body-md text-on-surface font-medium">$925</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary tracking-normal">Smooth calfskin with deep plunge vamp &amp; lacquered sole</p>
+<div class="flex items-center justify-between mt-2 pt-2 border-t border-hairline-gray/60 font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>HEEL: 105 MM / 4.1 IN</span>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 bg-primary border border-hairline-gray inline-block" title="Noir Leather"></span>
+<span class="w-2.5 h-2.5 bg-surface border border-hairline-gray inline-block" title="Blanc Craie"></span>
+</div>
+</div>
+</div>
+</article>
+<!-- PRODUCT 3: TRIBUTE 105 SANDAL -->
+<article class="group relative flex flex-col justify-between border-b md:border-b-0 md:border-r border-hairline-gray bg-optic-white p-space-md lg:p-space-lg transition-all duration-300">
+<div class="flex items-start justify-between w-full z-10">
+<span class="font-label-sm text-label-sm bg-platinum-muted text-on-surface px-2 py-0.5 uppercase tracking-widest font-medium">CLASSIC</span>
+<button aria-label="Save to Wishlist" class="wishlist-btn text-on-surface hover:text-error transition-colors p-1" data-item="tribute-105">
+<span class="material-symbols-outlined text-[20px]">favorite_border</span>
+</button>
+</div>
+<div class="relative w-full aspect-[4/5] my-space-md flex items-center justify-center overflow-hidden bg-platinum-muted/40">
+<img class="object-contain w-full h-full p-4 transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Editorial product shot of Saint Laurent TRIBUTE 105 platform sandal in embossed crocodile shiny black leather. Featuring intertwining front straps, beveled high platform sole, and ankle buckle strap on minimal museum studio backdrop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuXEz-cYD_3MJABuJdtMC5T8nTkxU5qZESF-XEqHn-Z1abwxN-ATWjfNoJUpXB85lbZlNllROQzDjLjjqCVJNKnPYMnSO33E6mVz9THTQjLjYwrZgl4OEYdg-Gq5P0s0mF2aFG6bbLGoio28egpCj7msLPHc1VZlEkk5miC8VsspBpjIdpfXxSQdurZD2hNm8yEmu4ktU7kFADVs3eWQRSYjcOkwIXImgigD96GwEE"/>
+<div class="absolute bottom-2 left-2 right-2 bg-optic-white/95 backdrop-blur border border-hairline-gray py-2 px-3 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-between">
+<span class="font-label-sm text-label-sm tracking-widest text-on-surface">QUICK ACQUIRE</span>
+<span class="font-label-sm text-label-sm text-secondary">36 • 37 • 37.5 • 39 • 40.5</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 w-full pt-space-xs">
+<div class="flex items-baseline justify-between">
+<h2 class="font-label-caps text-label-caps tracking-widest uppercase text-on-surface font-semibold">TRIBUTE 105 SANDAL</h2>
+<span class="font-body-md text-body-md text-on-surface font-medium">$1,150</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary tracking-normal">Crocodile-embossed leather with bevel platform</p>
+<div class="flex items-center justify-between mt-2 pt-2 border-t border-hairline-gray/60 font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>HEEL: 105 MM / 30 MM PLATFORM</span>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 bg-primary border border-hairline-gray inline-block" title="Noir Croco"></span>
+<span class="w-2.5 h-2.5 bg-[#4a2e1d] border border-hairline-gray inline-block" title="Brun Havana"></span>
+</div>
+</div>
+</div>
+</article>
+<!-- PRODUCT 4: LISA 95 SLINGBACK -->
+<article class="group relative flex flex-col justify-between bg-optic-white p-space-md lg:p-space-lg transition-all duration-300">
+<div class="flex items-start justify-between w-full z-10">
+<span class="font-label-sm text-label-sm bg-primary text-on-primary px-2 py-0.5 uppercase tracking-widest font-medium">LIMITED EDITION</span>
+<button aria-label="Save to Wishlist" class="wishlist-btn text-on-surface hover:text-error transition-colors p-1" data-item="lisa-95">
+<span class="material-symbols-outlined text-[20px]">favorite_border</span>
+</button>
+</div>
+<div class="relative w-full aspect-[4/5] my-space-md flex items-center justify-center overflow-hidden bg-platinum-muted/40">
+<img class="object-contain w-full h-full p-4 transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Haute couture luxury product view of Saint Laurent LISA 95 slingback heel crafted in deep noir silk duchesse satin, adorned with a razor-thin crystal pavé buckle on the vamp and sculptural tapered kitten-stiletto heel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFA-wbEL_0Hw1d0C-A05VRPkBfVXP0g4UmZTob3Udi9nOhpRuXZtTaPcRa501Qv_r9_HoxoWXnvq-9a3xvsk2u22YHXpptwBibcKO2ghRUPWmovf1zHccM5ur4DUitDvhY6MiZvgjbQ2wgsVD1fTcn_b3eNPRfL2n75JmnA5BPWx-6IUMxik2OLoRu68LJldVfuOIL9sgpkFMbK6sfi1Ucu7EkE_oSl6UEhTaCbGQO"/>
+<div class="absolute bottom-2 left-2 right-2 bg-optic-white/95 backdrop-blur border border-hairline-gray py-2 px-3 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-between">
+<span class="font-label-sm text-label-sm tracking-widest text-on-surface">QUICK ACQUIRE</span>
+<span class="font-label-sm text-label-sm text-secondary">37 • 38 • 39 • 40</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 w-full pt-space-xs">
+<div class="flex items-baseline justify-between">
+<h2 class="font-label-caps text-label-caps tracking-widest uppercase text-on-surface font-semibold">LISA 95 SLINGBACK</h2>
+<span class="font-body-md text-body-md text-on-surface font-medium">$1,290</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary tracking-normal">Silk satin with pavé crystal buckle &amp; slingback strap</p>
+<div class="flex items-center justify-between mt-2 pt-2 border-t border-hairline-gray/60 font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>HEEL: 95 MM / 3.7 IN</span>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 bg-primary border border-hairline-gray inline-block" title="Noir Satin"></span>
+</div>
+</div>
+</div>
+</article>
+</div>
+<!-- Editorial Centerfold Split: Campaign Staging -->
+<div class="grid grid-cols-1 lg:grid-cols-12 border-b border-hairline-gray bg-primary text-on-primary">
+<div class="lg:col-span-6 relative min-h-[420px] lg:min-h-[580px] overflow-hidden bg-cover bg-center" data-alt="Black and white high-fashion campaign photograph shot in Parisian midnight street style: an impeccably dressed model in a sharp black tailored tuxedo cape walking with high poise, wearing the Saint Laurent OPYUM metal monogram stiletto heels. Long dramatic cast shadows, wet cobblestone reflections, uncompromising French luxury atmosphere." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBddvzMdPM-ve3Z2Ct7oMzDvEzc8uioykWA8iu5DM1Dne_1aU_13UbBvC3ZSfQCYZukI_oXP3WmTg-GCcBA7AXtxVNIgS5rUKXFX9ysTpoBThZ-Xee6aGEGxzxWEL0_m1QeFabLumb011_VIBWDr53NRHgbq0Wl-UWkzERyEB3efu7B7tLazm6HV77rbrkVkSljGpOL2NAKdjSN09ObgByLXtY5koFPrNU90bUKorHe')">
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-space-lg left-space-lg right-space-lg">
+<span class="font-label-sm text-label-sm tracking-[0.3em] uppercase text-on-primary/70">WINTER 2024 CAMPAIGN</span>
+<p class="font-headline-md text-headline-md uppercase tracking-wider mt-1 text-on-primary">
+            "A RIGID TENSION BETWEEN ELEGANCE AND PROVOCATION."
+          </p>
+</div>
+</div>
+<div class="lg:col-span-6 p-space-lg lg:p-space-xl flex flex-col justify-between">
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center gap-space-sm font-label-caps text-label-caps tracking-widest text-on-primary/60">
+<span>MAISON SAINT LAURENT</span>
+<span>•</span>
+<span>ATELIER DE CHAUSSURES</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg uppercase tracking-tight leading-tight text-on-primary">
+            THE ARCHITECTURE<br/>OF EQUILIBRIUM
+          </h3>
+<p class="font-body-md text-body-md text-on-primary/80 max-w-lg leading-relaxed font-normal">
+            Conceived as structural sculptures, Saint Laurent heels undergo rigorous engineering at the Scandicci ateliers in Tuscany. The interlocking YSL monogram heel is forged from high-density tempered brass, calibrated down to the millimeter to distribute weight seamlessly through the arch without compromising the razor-sharp silhouette.
+          </p>
+<div class="grid grid-cols-2 gap-space-md pt-space-sm border-t border-hairline-gray/20">
+<div>
+<span class="font-label-caps text-label-caps text-on-primary block uppercase">TEMPERED BRASS</span>
+<span class="font-body-sm text-body-sm text-on-primary/60">Anti-torsion monolithic core</span>
+</div>
+<div>
+<span class="font-label-caps text-label-caps text-on-primary block uppercase">HAND-LACQUERED</span>
+<span class="font-body-sm text-body-sm text-on-primary/60">Triple-layered gloss finish</span>
+</div>
+</div>
+</div>
+<div class="pt-space-lg flex items-center gap-space-md">
+<button class="bg-optic-white text-primary px-space-lg py-space-sm font-label-caps text-label-caps uppercase hover:bg-transparent hover:text-on-primary border border-optic-white transition-all">
+            READ THE MONOGRAPH
+          </button>
+<a class="font-label-caps text-label-caps uppercase tracking-widest text-on-primary hover:text-on-primary/60 border-b border-on-primary pb-0.5 transition-colors" href="#services">
+            BOOK VIP FITTING
+          </a>
+</div>
+</div>
+</div>
+<!-- Product Grid Part II: Additional Distinct Icons -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 border-b border-hairline-gray">
+<!-- PRODUCT 5: BLADE 110 SQUARE-TOE -->
+<article class="group relative flex flex-col justify-between border-b md:border-b-0 md:border-r border-hairline-gray bg-optic-white p-space-md lg:p-space-lg transition-all duration-300">
+<div class="flex items-start justify-between w-full z-10">
+<span class="font-label-sm text-label-sm border border-hairline-gray text-secondary px-2 py-0.5 uppercase tracking-widest font-medium">RUNWAY FOCUS</span>
+<button aria-label="Save to Wishlist" class="wishlist-btn text-on-surface hover:text-error transition-colors p-1" data-item="blade-110">
+<span class="material-symbols-outlined text-[20px]">favorite_border</span>
+</button>
+</div>
+<div class="relative w-full aspect-[4/5] my-space-md flex items-center justify-center overflow-hidden bg-platinum-muted/40">
+<img class="object-contain w-full h-full p-4 transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Editorial catalog studio photography of Saint Laurent BLADE 110 square-toe pump in supple black lambskin nappa leather. Architectural slingback heel with severe geometric square toe and razor-straight metallic heel pillar, shot on high-fashion off-white backdrop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADm9Fn59AXJ_PRLO23hPJ_IS2QxeyvmSk7JnI_UhiK5BFmyYsWsfrrK7tU9fmDwOBS10K5XY7WituQG5f-rJCfIK5IwChE_PtH7VtvqiXCsY3ge51Mz6S8KdiT5S-uOWe9iN8QQAfufnUfu2Uexyh6trpNLPXJ0_6GV4op8L7DG3x0qM0A5XwkyEzQlmZ0_8JQ0M9ST2kq_nV583klURMaJHTC4Yn6xf-xAQIBfmNO"/>
+<div class="absolute bottom-2 left-2 right-2 bg-optic-white/95 backdrop-blur border border-hairline-gray py-2 px-3 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-between">
+<span class="font-label-sm text-label-sm tracking-widest text-on-surface">QUICK ACQUIRE</span>
+<span class="font-label-sm text-label-sm text-secondary">36 • 37 • 38 • 39 • 41</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 w-full pt-space-xs">
+<div class="flex items-baseline justify-between">
+<h2 class="font-label-caps text-label-caps tracking-widest uppercase text-on-surface font-semibold">BLADE 110 PUMP</h2>
+<span class="font-body-md text-body-md text-on-surface font-medium">$1,050</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary tracking-normal">Supple nappa leather with geometric square toe</p>
+<div class="flex items-center justify-between mt-2 pt-2 border-t border-hairline-gray/60 font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>HEEL: 110 MM / 4.3 IN</span>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 bg-primary border border-hairline-gray inline-block" title="Noir Lambskin"></span>
+<span class="w-2.5 h-2.5 bg-surface-variant border border-hairline-gray inline-block" title="Argent Chrome"></span>
+</div>
+</div>
+</div>
+</article>
+<!-- PRODUCT 6: ZOE 105 METALLIC D'ORSAY -->
+<article class="group relative flex flex-col justify-between border-b md:border-b-0 lg:border-r border-hairline-gray bg-optic-white p-space-md lg:p-space-lg transition-all duration-300">
+<div class="flex items-start justify-between w-full z-10">
+<span class="font-label-sm text-label-sm bg-primary text-on-primary px-2 py-0.5 uppercase tracking-widest font-medium">COUTURE EDITION</span>
+<button aria-label="Save to Wishlist" class="wishlist-btn text-on-surface hover:text-error transition-colors p-1" data-item="zoe-105">
+<span class="material-symbols-outlined text-[20px]">favorite_border</span>
+</button>
+</div>
+<div class="relative w-full aspect-[4/5] my-space-md flex items-center justify-center overflow-hidden bg-platinum-muted/40">
+<img class="object-contain w-full h-full p-4 transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Editorial product shot of Saint Laurent ZOE 105 D'Orsay pump sculpted in liquid reflective mirror gold laminated calfskin. Provocative asymmetrical open-side arch, sharp pointed toe, and ultra-skinny covered stiletto heel on minimal gallery set." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDw19UIpKfCrc2YFJLBufRdYJq9iVmkGOnY_AdBWz_c9OwzRd4IcITgAGSyfmu5nca02INLOn3NIHHCta4PzR13keuLl2hk7_lngamkSznwicHba_0cCtj3ITlcC7JFAvOXHCxvyRWZ91li1sWVXgCbBic_EAn2eyQbebvwOkOuI34d2MKSUpa4reeN_gGzl6ZQx9vylb36yu5eU5qtfneaKZbQapy-oiLDSbQfGvX-"/>
+<div class="absolute bottom-2 left-2 right-2 bg-optic-white/95 backdrop-blur border border-hairline-gray py-2 px-3 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-between">
+<span class="font-label-sm text-label-sm tracking-widest text-on-surface">QUICK ACQUIRE</span>
+<span class="font-label-sm text-label-sm text-secondary">36.5 • 37 • 38 • 39</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 w-full pt-space-xs">
+<div class="flex items-baseline justify-between">
+<h2 class="font-label-caps text-label-caps tracking-widest uppercase text-on-surface font-semibold">ZOE 105 D'ORSAY</h2>
+<span class="font-body-md text-body-md text-on-surface font-medium">$995</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary tracking-normal">Liquid gold laminated calfskin with open arch profile</p>
+<div class="flex items-center justify-between mt-2 pt-2 border-t border-hairline-gray/60 font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>HEEL: 105 MM / 4.1 IN</span>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 bg-[#d4af37] border border-hairline-gray inline-block" title="Or Laminé"></span>
+<span class="w-2.5 h-2.5 bg-hairline-gray border border-hairline-gray inline-block" title="Argent Miroir"></span>
+</div>
+</div>
+</div>
+</article>
+<!-- PRODUCT 7: OPYUM 85 SANDAL IN SUEDE -->
+<article class="group relative flex flex-col justify-between border-b md:border-b-0 md:border-r border-hairline-gray bg-optic-white p-space-md lg:p-space-lg transition-all duration-300">
+<div class="flex items-start justify-between w-full z-10">
+<span class="font-label-sm text-label-sm bg-platinum-muted text-on-surface px-2 py-0.5 uppercase tracking-widest font-medium">SOIRÉE ESSENTIAL</span>
+<button aria-label="Save to Wishlist" class="wishlist-btn text-on-surface hover:text-error transition-colors p-1" data-item="opyum-85">
+<span class="material-symbols-outlined text-[20px]">favorite_border</span>
+</button>
+</div>
+<div class="relative w-full aspect-[4/5] my-space-md flex items-center justify-center overflow-hidden bg-platinum-muted/40">
+<img class="object-contain w-full h-full p-4 transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Close-up luxury footwear photo of Saint Laurent OPYUM 85 open-toe sandal in deep matte black goatskin velvet suede. Slender ankle wrap strap with small engraved square buckle, supported by the signature sculpted black interlocking monogram metal heel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHiABPYFvWbQSoyXuGS8Kv6wYkU0B34xuSCHTgGj82vEk17XZsp1igj_E3THYQO5qoy4h_GLSN9hHxQR5BUj8kRx5KRjzuaJXX2sxifSVxdcC9rAaF2BxVoMCZI8IpayYnO0qmuoyQnPRR-_mXl5t-Kt4kdK-luo9-y_98pROlNhVj0hs3ENsRAUP_Wc3Odb-73mbByDjknat2ObstSjxsYOx5ZNujnUnkr7qn2zaz"/>
+<div class="absolute bottom-2 left-2 right-2 bg-optic-white/95 backdrop-blur border border-hairline-gray py-2 px-3 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-between">
+<span class="font-label-sm text-label-sm tracking-widest text-on-surface">QUICK ACQUIRE</span>
+<span class="font-label-sm text-label-sm text-secondary">35 • 36 • 37 • 38 • 39 • 40</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 w-full pt-space-xs">
+<div class="flex items-baseline justify-between">
+<h2 class="font-label-caps text-label-caps tracking-widest uppercase text-on-surface font-semibold">OPYUM 85 SANDAL</h2>
+<span class="font-body-md text-body-md text-on-surface font-medium">$1,390</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary tracking-normal">Matte suede with tonal YSL monogram heel</p>
+<div class="flex items-center justify-between mt-2 pt-2 border-t border-hairline-gray/60 font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>HEEL: 85 MM / 3.3 IN</span>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 bg-primary border border-hairline-gray inline-block" title="Suede Noir"></span>
+<span class="w-2.5 h-2.5 bg-[#423126] border border-hairline-gray inline-block" title="Suede Chocolat"></span>
+</div>
+</div>
+</div>
+</article>
+<!-- PRODUCT 8: CARMINE 120 CAGED STILETTO -->
+<article class="group relative flex flex-col justify-between bg-optic-white p-space-md lg:p-space-lg transition-all duration-300">
+<div class="flex items-start justify-between w-full z-10">
+<span class="font-label-sm text-label-sm border border-primary text-on-surface px-2 py-0.5 uppercase tracking-widest font-medium">RUNWAY EXCLUSIVE</span>
+<button aria-label="Save to Wishlist" class="wishlist-btn text-on-surface hover:text-error transition-colors p-1" data-item="carmine-120">
+<span class="material-symbols-outlined text-[20px]">favorite_border</span>
+</button>
+</div>
+<div class="relative w-full aspect-[4/5] my-space-md flex items-center justify-center overflow-hidden bg-platinum-muted/40">
+<img class="object-contain w-full h-full p-4 transition-transform duration-700 ease-out group-hover:scale-105" data-alt="Striking editorial fashion photo of Saint Laurent CARMINE 120 caged stiletto pump in glossy black boxcalf leather. Caged ankle straps with delicate lace-up leather cord and dramatic 120mm architectural stiletto on pristine Parisian cyclorama." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTCqpKUxMDUscEQe5Oxi1fAgU2jAzR_NwHZEbkMNxgN0x6gfdBs4NsCtPXOnfXiDSYTN112pAon_UL7HgFJEg3tJMqaJag6mqOje5Y3cEPmGDi4Sk1F3A-X-qvqxZu6uqQo3oX5BbowfZdgqu6hcz0TZlPpQKcJznz2gGA8mm5aCACzNIObXl3D0WxECv_eX5n17J8S3-Nh2QFKX8sPfRk53NgiP469ZYQ8_D1qZ-K"/>
+<div class="absolute bottom-2 left-2 right-2 bg-optic-white/95 backdrop-blur border border-hairline-gray py-2 px-3 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-between">
+<span class="font-label-sm text-label-sm tracking-widest text-on-surface">QUICK ACQUIRE</span>
+<span class="font-label-sm text-label-sm text-secondary">37 • 38 • 39</span>
+</div>
+</div>
+<div class="flex flex-col gap-1 w-full pt-space-xs">
+<div class="flex items-baseline justify-between">
+<h2 class="font-label-caps text-label-caps tracking-widest uppercase text-on-surface font-semibold">CARMINE 120 STILETTO</h2>
+<span class="font-body-md text-body-md text-on-surface font-medium">$1,550</span>
+</div>
+<p class="font-body-sm text-body-sm text-secondary tracking-normal">Gloss calfskin with caged ankle ties &amp; extreme stiletto</p>
+<div class="flex items-center justify-between mt-2 pt-2 border-t border-hairline-gray/60 font-label-sm text-label-sm text-on-surface-variant uppercase">
+<span>HEEL: 120 MM / 4.7 IN</span>
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 bg-primary border border-hairline-gray inline-block" title="Gloss Noir"></span>
+</div>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Interactive Heel Anatomy & Fitting Drawer Section (Haute Craftsmanship) -->
+<section class="w-full bg-surface-container-low px-margin md:px-margin-desktop py-space-xl border-b border-hairline-gray">
+<div class="max-w-6xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between border-b border-hairline-gray pb-space-md gap-4">
+<div>
+<span class="font-label-caps text-label-caps tracking-widest text-secondary uppercase">SAVOIR-FAIRE SPECIFICATIONS</span>
+<h2 class="font-headline-lg text-headline-lg uppercase text-on-surface mt-1">THE GEOMETRY OF PERFECTION</h2>
+</div>
+<div class="font-body-sm text-body-sm text-secondary max-w-md">
+          Every stiletto is engineered with an internal steel shank and cushioned memory vamp to deliver uncompromising architectural height with flawless stability.
+        </div>
+</div>
+<!-- 3-Column Technical Showcase -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<div class="flex flex-col gap-space-xs p-space-md bg-optic-white border border-hairline-gray">
+<span class="font-label-caps text-label-caps text-secondary uppercase">01 / ARCH CALIBRATION</span>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface">FLORENTINE INCLINE</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            The footbed follows the precise natural curve of the metatarsus, transferring vertical body weight into the core vertical vector of the heel.
+          </p>
+<div class="mt-space-md pt-space-xs border-t border-hairline-gray font-label-sm text-label-sm text-on-surface tracking-widest uppercase">
+            TOLERANCE: ±0.04 MM
+          </div>
+</div>
+<div class="flex flex-col gap-space-xs p-space-md bg-optic-white border border-hairline-gray">
+<span class="font-label-caps text-label-caps text-secondary uppercase">02 / STRUCTURE</span>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface">MONOGRAM CASTING</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Interlocking 'YSL' letterforms cast in solid aeronautical zinc-alloy brass, treated with vacuum PVD coating to resist scuffs and oxidization.
+          </p>
+<div class="mt-space-md pt-space-xs border-t border-hairline-gray font-label-sm text-label-sm text-on-surface tracking-widest uppercase">
+            TENSILE RATING: 220 MPA
+          </div>
+</div>
+<div class="flex flex-col gap-space-xs p-space-md bg-optic-white border border-hairline-gray">
+<span class="font-label-caps text-label-caps text-secondary uppercase">03 / OUTSOLE FINISH</span>
+<h3 class="font-headline-sm text-headline-sm uppercase text-on-surface">LACQUERED CUOIO</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Full-grain Italian sole leather buffed by master artisans, coated in mirror black lacquer with debossed Maison logo and size stamping.
+          </p>
+<div class="mt-space-md pt-space-xs border-t border-hairline-gray font-label-sm text-label-sm text-on-surface tracking-widest uppercase">
+            LEATHER: 100% CALFSKIN
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Client Concierge & VIP Services Strip (Pure Luxury Credibility) -->
+<section class="w-full bg-optic-white px-margin md:px-margin-desktop py-space-xl border-b border-hairline-gray" id="services">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+<div class="flex items-start gap-space-md">
+<span class="material-symbols-outlined text-[28px] text-primary">local_shipping</span>
+<div class="flex flex-col gap-1">
+<h4 class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest font-semibold">WHITE-GLOVE CONCIERGE</h4>
+<p class="font-body-sm text-body-sm text-secondary leading-relaxed">
+            Same-day and next-day courier delivery available in Paris, New York, London, and Tokyo. Complimentary climate-controlled returns.
+          </p>
+<a class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider underline underline-offset-4 mt-1" href="#">SHIPPING POLICIES</a>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<span class="material-symbols-outlined text-[28px] text-primary">meeting_room</span>
+<div class="flex flex-col gap-1">
+<h4 class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest font-semibold">SALON PRIVÉ FITTING</h4>
+<p class="font-body-sm text-body-sm text-secondary leading-relaxed">
+            Reserve a private suite at our flagship boutique with a dedicated shoe specialist and champagne reception for size matching.
+          </p>
+<button class="text-left font-label-sm text-label-sm text-on-surface uppercase tracking-wider underline underline-offset-4 mt-1" id="book-appointment-btn">REQUEST APPOINTMENT</button>
+</div>
+</div>
+<div class="flex items-start gap-space-md">
+<span class="material-symbols-outlined text-[28px] text-primary">verified</span>
+<div class="flex flex-col gap-1">
+<h4 class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest font-semibold">HEEL CARE &amp; SOLE SERVICE</h4>
+<p class="font-body-sm text-body-sm text-secondary leading-relaxed">
+            Every purchase includes lifetime heel-tap replacement and access to the Saint Laurent Restoration Atelier for sole protection re-lacquering.
+          </p>
+<a class="font-label-sm text-label-sm text-on-surface uppercase tracking-wider underline underline-offset-4 mt-1" href="#">ATELIER REPAIRS</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Quick-Acquire Drawer (Slide-Over Simulation) -->
+<aside class="fixed inset-y-0 right-0 w-full sm:w-[420px] bg-optic-white border-l border-primary shadow-2xl z-50 transform translate-x-full transition-transform duration-300 flex flex-col justify-between" id="quick-cart-drawer">
+<div class="p-space-lg flex flex-col h-full overflow-y-auto">
+<div class="flex items-center justify-between border-b border-hairline-gray pb-space-sm">
+<span class="font-label-caps text-label-caps text-on-surface tracking-widest uppercase">SHOPPING BAG (1)</span>
+<button class="text-on-surface hover:text-secondary p-1" id="close-drawer-btn">
+<span class="material-symbols-outlined text-[22px]">close</span>
+</button>
+</div>
+<div class="py-space-md flex gap-space-md border-b border-hairline-gray my-space-md">
+<div class="w-20 h-24 bg-platinum-muted p-1 flex-shrink-0 flex items-center justify-center">
+<img class="w-full h-full object-contain" data-alt="Micro thumbnail of Saint Laurent OPYUM 110 pump in black patent calfskin leather with black monogram heel on seamless white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOUO5NIJ-g5XGfAwk8OC4OUkO6M7FXLbptjP00d9i-eK7QqY1ZQpns0AOPnIm68SVOXB0Nd8o3drNYTD-ywJZ5SabOrxBa87Xisk1hVf7IWo2TgKScuwXPT87IAolsSk0LsASiN4K5ityW1P8pLLzoH1VwAAL_jCQMlCdGbGwDkL4sSanyK4SEO0fK2HdqCISADIO_7hzY0oNtyijF1MLMOWIybhTxfzwoSlPabQ_X"/>
+</div>
+<div class="flex flex-col justify-between">
+<div>
+<span class="font-label-caps text-label-caps uppercase text-on-surface block font-semibold">OPYUM 110 PUMPS</span>
+<span class="font-body-sm text-body-sm text-secondary">PATENT LEATHER / NOIR</span>
+<div class="font-label-sm text-label-sm text-on-surface-variant mt-1 uppercase">SIZE: 38.5 IT / HEEL 110MM</div>
+</div>
+<span class="font-body-md text-body-md text-on-surface font-medium">$1,490</span>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm text-body-sm font-body-sm text-on-surface-variant">
+<div class="flex justify-between">
+<span>SUBTOTAL</span>
+<span class="text-on-surface font-medium">$1,490</span>
+</div>
+<div class="flex justify-between">
+<span>WHITE GLOVE SHIPPING</span>
+<span class="text-on-surface font-medium uppercase">COMPLIMENTARY</span>
+</div>
+<div class="flex justify-between border-t border-hairline-gray pt-2 text-on-surface font-semibold font-body-md">
+<span>ESTIMATED TOTAL</span>
+<span>$1,490</span>
+</div>
+</div>
+<div class="mt-auto pt-space-lg flex flex-col gap-space-xs">
+<button class="w-full bg-primary text-on-primary py-space-sm font-label-caps text-label-caps uppercase tracking-widest hover:bg-optic-white hover:text-primary border border-primary transition-all">
+          PROCEED TO CHECKOUT
+        </button>
+<button class="w-full text-center py-2 font-label-sm text-label-sm uppercase tracking-widest text-secondary hover:text-on-surface" id="keep-shopping-btn">
+          CONTINUE SHOPPING
+        </button>
+</div>
+</div>
+</aside>
+<!-- Modals / VIP Appointment Overlay -->
+<div class="fixed inset-0 bg-primary/60 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4" id="appointment-modal">
+<div class="bg-optic-white border border-primary w-full max-w-lg p-space-lg flex flex-col gap-space-md">
+<div class="flex items-center justify-between border-b border-hairline-gray pb-2">
+<span class="font-label-caps text-label-caps tracking-widest uppercase">SALON PRIVÉ • PRIVATE CONSULTATION</span>
+<button class="text-on-surface hover:text-secondary" id="close-modal-btn">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-secondary">
+        Select your preferred European or North American Maison flagship. A dedicated senior footwear curator will prepare requested silhouettes in your bespoke size range.
+      </p>
+<form class="flex flex-col gap-space-sm" onsubmit="event.preventDefault(); alert('Your appointment request has been transmitted to the Saint Laurent Concierge.'); document.getElementById('appointment-modal').classList.add('hidden');">
+<div>
+<label class="block font-label-sm text-label-sm text-secondary uppercase mb-1">SELECT BOUTIQUE</label>
+<select class="w-full bg-transparent border border-charcoal-border py-2 px-3 font-body-sm text-body-sm focus:outline-none">
+<option>PARIS • 37 RUE DE BELLECHASSE</option>
+<option>PARIS • 213 RUE SAINT-HONORÉ</option>
+<option>NEW YORK • 855 MADISON AVENUE</option>
+<option>BEVERLY HILLS • 323 NORTH RODEO DRIVE</option>
+<option>LONDON • 171 NEW BOND STREET</option>
+<option>MILAN • VIA MONTENAPOLEONE 8</option>
+</select>
+</div>
+<div class="grid grid-cols-2 gap-space-sm">
+<div>
+<label class="block font-label-sm text-label-sm text-secondary uppercase mb-1">YOUR NAME</label>
+<input class="w-full bg-transparent border border-hairline-gray py-2 px-3 font-body-sm text-body-sm placeholder:text-outline focus:border-primary focus:outline-none" placeholder="FIRST &amp; LAST NAME" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-secondary uppercase mb-1">CONTACT EMAIL</label>
+<input class="w-full bg-transparent border border-hairline-gray py-2 px-3 font-body-sm text-body-sm placeholder:text-outline focus:border-primary focus:outline-none" placeholder="EMAIL ADDRESS" required="" type="email"/>
+</div>
+</div>
+<div>
+<label class="block font-label-sm text-label-sm text-secondary uppercase mb-1">PREFERRED SHOE SIZE</label>
+<input class="w-full bg-transparent border border-hairline-gray py-2 px-3 font-body-sm text-body-sm placeholder:text-outline focus:border-primary focus:outline-none" placeholder="E.G. IT 38.5 / US 8.5" type="text"/>
+</div>
+<button class="w-full bg-primary text-on-primary py-space-sm mt-space-xs font-label-caps text-label-caps uppercase hover:bg-optic-white hover:text-primary border border-primary transition-all" type="submit">
+          CONFIRM RESERVATION REQUEST
+        </button>
+</form>
+</div>
+</div>
+</div>
+<script>
+  // Wishlist toggle interaction
+  document.querySelectorAll('.wishlist-btn').forEach(btn => {
+    btn.addEventListener('click', function(e) {
+      e.stopPropagation();
+      const icon = this.querySelector('.material-symbols-outlined');
+      if (icon.textContent === 'favorite_border') {
+        icon.textContent = 'favorite';
+        icon.classList.add('text-primary');
+        icon.style.fontVariationSettings = "'FILL' 1";
+      } else {
+        icon.textContent = 'favorite_border';
+        icon.classList.remove('text-primary');
+        icon.style.fontVariationSettings = "'FILL' 0";
+      }
+    });
+  });
+
+  // Filter tabs active toggle
+  document.querySelectorAll('.filter-tab').forEach(tab => {
+    tab.addEventListener('click', function() {
+      document.querySelectorAll('.filter-tab').forEach(t => {
+        t.classList.remove('text-on-surface', 'font-semibold', 'border-b', 'border-primary');
+        t.classList.add('text-on-surface-variant');
+      });
+      this.classList.remove('text-on-surface-variant');
+      this.classList.add('text-on-surface', 'font-semibold', 'border-b', 'border-primary');
+    });
+  });
+
+  // Quick Acquire Drawer Triggers
+  const drawer = document.getElementById('quick-cart-drawer');
+  const openTriggers = document.querySelectorAll('[href="#quick-cart"], .group:hover .bg-optic-white\\/95, [data-path="shopping-bag"]');
+  const closeDrawer = document.getElementById('close-drawer-btn');
+  const keepShopping = document.getElementById('keep-shopping-btn');
+
+  document.querySelectorAll('.group .bg-optic-white\\/95').forEach(bar => {
+    bar.style.cursor = 'pointer';
+    bar.addEventListener('click', () => {
+      drawer.classList.remove('translate-x-full');
+    });
+  });
+
+  closeDrawer.addEventListener('click', () => drawer.classList.add('translate-x-full'));
+  keepShopping.addEventListener('click', () => drawer.classList.add('translate-x-full'));
+
+  // VIP Appointment Modal Triggers
+  const modal = document.getElementById('appointment-modal');
+  const openModalBtn = document.getElementById('book-appointment-btn');
+  const closeModalBtn = document.getElementById('close-modal-btn');
+
+  if (openModalBtn) {
+    openModalBtn.addEventListener('click', () => modal.classList.remove('hidden'));
+  }
+  if (closeModalBtn) {
+    closeModalBtn.addEventListener('click', () => modal.classList.add('hidden'));
+  }
+  modal.addEventListener('click', (e) => {
+    if (e.target === modal) modal.classList.add('hidden');
+  });
+</script></main><footer class="w-full bg-surface-container-lowest"><div class="w-full px-margin md:px-margin-desktop py-space-xl"><div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-desktop"><div class="flex flex-col gap-space-md"><span class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest">CLIENT SERVICE</span><div class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant"><a class="hover:text-on-surface transition-colors" data-path="contact" href="#">CONTACT US</a><a class="hover:text-on-surface transition-colors" data-path="shipping-and-returns" href="#">SHIPPING &amp; RETURNS</a><a class="hover:text-on-surface transition-colors" data-path="track-orders" href="#">TRACK YOUR ORDER</a><a class="hover:text-on-surface transition-colors" data-path="care-and-repairs" href="#">CARE &amp; REPAIRS</a></div></div><div class="flex flex-col gap-space-md"><span class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest">THE MAISON</span><div class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant"><a class="hover:text-on-surface transition-colors" data-path="boutiques" href="#">BOUTIQUES &amp; APPOINTMENTS</a><a class="hover:text-on-surface transition-colors" data-path="sustainability" href="#">SUSTAINABILITY &amp; ETHICS</a><a class="hover:text-on-surface transition-colors" data-path="careers" href="#">CAREERS</a><a class="hover:text-on-surface transition-colors" data-path="editorial" href="#">FONDATION PIERRE BERGÉ</a></div></div><div class="flex flex-col gap-space-md"><span class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest">LEGAL</span><div class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant"><a class="hover:text-on-surface transition-colors" data-path="privacy-policy" href="#">PRIVACY &amp; COOKIES</a><a class="hover:text-on-surface transition-colors" data-path="terms-of-sale" href="#">TERMS OF SALE</a><a class="hover:text-on-surface transition-colors" data-path="accessibility" href="#">ACCESSIBILITY</a></div></div><div class="flex flex-col gap-space-md"><span class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest">NEWSLETTER</span><p class="font-body-sm text-body-sm text-on-surface-variant">Subscribe to receive exclusive access to private presentations and seasonal releases.</p><form class="flex flex-col gap-space-sm mt-space-xs"><div class="flex items-center"><input class="w-full bg-transparent py-space-sm font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none" placeholder="ENTER YOUR EMAIL" type="email"/><button class="bg-primary text-on-primary px-space-md py-space-sm font-label-caps text-label-caps uppercase hover:bg-optic-white hover:text-primary transition-all" type="button">SUBMIT</button></div></form></div></div><div class="mt-space-xl pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md font-label-sm text-label-sm text-on-surface-variant tracking-widest uppercase"><div class="flex items-center gap-space-lg"><a class="hover:text-on-surface transition-colors" href="#">INSTAGRAM</a><a class="hover:text-on-surface transition-colors" href="#">SPOTIFY</a><a class="hover:text-on-surface transition-colors" href="#">YOUTUBE</a></div><div>© 2025 SAINT LAURENT. ALL RIGHTS RESERVED.</div></div></div></footer></body></html>
