@@ -544,7 +544,7 @@
 <p class="font-body-sm text-body-sm text-secondary">
         Select your preferred European or North American Maison flagship. A dedicated senior footwear curator will prepare requested silhouettes in your bespoke size range.
       </p>
-<form class="flex flex-col gap-space-sm" onsubmit="event.preventDefault(); alert('Your appointment request has been transmitted to the Saint Laurent Concierge.'); document.getElementById('appointment-modal').classList.add('hidden');">
+<form class="flex flex-col gap-space-sm">
 <div>
 <label class="block font-label-sm text-label-sm text-secondary uppercase mb-1">SELECT BOUTIQUE</label>
 <select class="w-full bg-transparent border border-charcoal-border py-2 px-3 font-body-sm text-body-sm focus:outline-none">
@@ -577,64 +577,4 @@
 </div>
 </div>
 </div>
-<script>
-  // Wishlist toggle interaction
-  document.querySelectorAll('.wishlist-btn').forEach(btn => {
-    btn.addEventListener('click', function(e) {
-      e.stopPropagation();
-      const icon = this.querySelector('.material-symbols-outlined');
-      if (icon.textContent === 'favorite_border') {
-        icon.textContent = 'favorite';
-        icon.classList.add('text-primary');
-        icon.style.fontVariationSettings = "'FILL' 1";
-      } else {
-        icon.textContent = 'favorite_border';
-        icon.classList.remove('text-primary');
-        icon.style.fontVariationSettings = "'FILL' 0";
-      }
-    });
-  });
-
-  // Filter tabs active toggle
-  document.querySelectorAll('.filter-tab').forEach(tab => {
-    tab.addEventListener('click', function() {
-      document.querySelectorAll('.filter-tab').forEach(t => {
-        t.classList.remove('text-on-surface', 'font-semibold', 'border-b', 'border-primary');
-        t.classList.add('text-on-surface-variant');
-      });
-      this.classList.remove('text-on-surface-variant');
-      this.classList.add('text-on-surface', 'font-semibold', 'border-b', 'border-primary');
-    });
-  });
-
-  // Quick Acquire Drawer Triggers
-  const drawer = document.getElementById('quick-cart-drawer');
-  const openTriggers = document.querySelectorAll('[href="#quick-cart"], .group:hover .bg-optic-white\\/95, [data-path="shopping-bag"]');
-  const closeDrawer = document.getElementById('close-drawer-btn');
-  const keepShopping = document.getElementById('keep-shopping-btn');
-
-  document.querySelectorAll('.group .bg-optic-white\\/95').forEach(bar => {
-    bar.style.cursor = 'pointer';
-    bar.addEventListener('click', () => {
-      drawer.classList.remove('translate-x-full');
-    });
-  });
-
-  closeDrawer.addEventListener('click', () => drawer.classList.add('translate-x-full'));
-  keepShopping.addEventListener('click', () => drawer.classList.add('translate-x-full'));
-
-  // VIP Appointment Modal Triggers
-  const modal = document.getElementById('appointment-modal');
-  const openModalBtn = document.getElementById('book-appointment-btn');
-  const closeModalBtn = document.getElementById('close-modal-btn');
-
-  if (openModalBtn) {
-    openModalBtn.addEventListener('click', () => modal.classList.remove('hidden'));
-  }
-  if (closeModalBtn) {
-    closeModalBtn.addEventListener('click', () => modal.classList.add('hidden'));
-  }
-  modal.addEventListener('click', (e) => {
-    if (e.target === modal) modal.classList.add('hidden');
-  });
-</script></main><footer class="w-full bg-surface-container-lowest"><div class="w-full px-margin md:px-margin-desktop py-space-xl"><div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-desktop"><div class="flex flex-col gap-space-md"><span class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest">CLIENT SERVICE</span><div class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant"><a class="hover:text-on-surface transition-colors" data-path="contact" href="#">CONTACT US</a><a class="hover:text-on-surface transition-colors" data-path="shipping-and-returns" href="#">SHIPPING &amp; RETURNS</a><a class="hover:text-on-surface transition-colors" data-path="track-orders" href="#">TRACK YOUR ORDER</a><a class="hover:text-on-surface transition-colors" data-path="care-and-repairs" href="#">CARE &amp; REPAIRS</a></div></div><div class="flex flex-col gap-space-md"><span class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest">THE MAISON</span><div class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant"><a class="hover:text-on-surface transition-colors" data-path="boutiques" href="#">BOUTIQUES &amp; APPOINTMENTS</a><a class="hover:text-on-surface transition-colors" data-path="sustainability" href="#">SUSTAINABILITY &amp; ETHICS</a><a class="hover:text-on-surface transition-colors" data-path="careers" href="#">CAREERS</a><a class="hover:text-on-surface transition-colors" data-path="editorial" href="#">FONDATION PIERRE BERGÉ</a></div></div><div class="flex flex-col gap-space-md"><span class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest">LEGAL</span><div class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant"><a class="hover:text-on-surface transition-colors" data-path="privacy-policy" href="#">PRIVACY &amp; COOKIES</a><a class="hover:text-on-surface transition-colors" data-path="terms-of-sale" href="#">TERMS OF SALE</a><a class="hover:text-on-surface transition-colors" data-path="accessibility" href="#">ACCESSIBILITY</a></div></div><div class="flex flex-col gap-space-md"><span class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest">NEWSLETTER</span><p class="font-body-sm text-body-sm text-on-surface-variant">Subscribe to receive exclusive access to private presentations and seasonal releases.</p><form class="flex flex-col gap-space-sm mt-space-xs"><div class="flex items-center"><input class="w-full bg-transparent py-space-sm font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none" placeholder="ENTER YOUR EMAIL" type="email"/><button class="bg-primary text-on-primary px-space-md py-space-sm font-label-caps text-label-caps uppercase hover:bg-optic-white hover:text-primary transition-all" type="button">SUBMIT</button></div></form></div></div><div class="mt-space-xl pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md font-label-sm text-label-sm text-on-surface-variant tracking-widest uppercase"><div class="flex items-center gap-space-lg"><a class="hover:text-on-surface transition-colors" href="#">INSTAGRAM</a><a class="hover:text-on-surface transition-colors" href="#">SPOTIFY</a><a class="hover:text-on-surface transition-colors" href="#">YOUTUBE</a></div><div>© 2025 SAINT LAURENT. ALL RIGHTS RESERVED.</div></div></div></footer></body></html>
+<script src="script.js" defer></script></main><footer class="w-full bg-surface-container-lowest"><div class="w-full px-margin md:px-margin-desktop py-space-xl"><div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-desktop"><div class="flex flex-col gap-space-md"><span class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest">CLIENT SERVICE</span><div class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant"><a class="hover:text-on-surface transition-colors" data-path="contact" href="#">CONTACT US</a><a class="hover:text-on-surface transition-colors" data-path="shipping-and-returns" href="#">SHIPPING &amp; RETURNS</a><a class="hover:text-on-surface transition-colors" data-path="track-orders" href="#">TRACK YOUR ORDER</a><a class="hover:text-on-surface transition-colors" data-path="care-and-repairs" href="#">CARE &amp; REPAIRS</a></div></div><div class="flex flex-col gap-space-md"><span class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest">THE MAISON</span><div class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant"><a class="hover:text-on-surface transition-colors" data-path="boutiques" href="#">BOUTIQUES &amp; APPOINTMENTS</a><a class="hover:text-on-surface transition-colors" data-path="sustainability" href="#">SUSTAINABILITY &amp; ETHICS</a><a class="hover:text-on-surface transition-colors" data-path="careers" href="#">CAREERS</a><a class="hover:text-on-surface transition-colors" data-path="editorial" href="#">FONDATION PIERRE BERGÉ</a></div></div><div class="flex flex-col gap-space-md"><span class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest">LEGAL</span><div class="flex flex-col gap-space-sm font-body-sm text-body-sm text-on-surface-variant"><a class="hover:text-on-surface transition-colors" data-path="privacy-policy" href="#">PRIVACY &amp; COOKIES</a><a class="hover:text-on-surface transition-colors" data-path="terms-of-sale" href="#">TERMS OF SALE</a><a class="hover:text-on-surface transition-colors" data-path="accessibility" href="#">ACCESSIBILITY</a></div></div><div class="flex flex-col gap-space-md"><span class="font-label-caps text-label-caps text-on-surface uppercase tracking-widest">NEWSLETTER</span><p class="font-body-sm text-body-sm text-on-surface-variant">Subscribe to receive exclusive access to private presentations and seasonal releases.</p><form class="flex flex-col gap-space-sm mt-space-xs"><div class="flex items-center"><input class="w-full bg-transparent py-space-sm font-body-sm text-body-sm text-on-surface placeholder:text-outline focus:outline-none" placeholder="ENTER YOUR EMAIL" type="email"/><button class="bg-primary text-on-primary px-space-md py-space-sm font-label-caps text-label-caps uppercase hover:bg-optic-white hover:text-primary transition-all" type="button">SUBMIT</button></div></form></div></div><div class="mt-space-xl pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md font-label-sm text-label-sm text-on-surface-variant tracking-widest uppercase"><div class="flex items-center gap-space-lg"><a class="hover:text-on-surface transition-colors" href="#">INSTAGRAM</a><a class="hover:text-on-surface transition-colors" href="#">SPOTIFY</a><a class="hover:text-on-surface transition-colors" href="#">YOUTUBE</a></div><div>© 2025 SAINT LAURENT. ALL RIGHTS RESERVED.</div></div></div></footer></body></html>
